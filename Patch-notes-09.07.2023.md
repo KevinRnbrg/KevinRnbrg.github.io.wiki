@@ -3,6 +3,7 @@
 # New features
 
 * Added a space background to the game.
+* Added a sprite for the spaceship.
 * Restarting the game will give the alien a random speed from 5-20 movement speed.
 * Win and loss count in the top left corner. Winning a game and restarting adds 1 point to wins and losing adds a point to losing.
 * Winning now makes the _"You win"_ text green.
