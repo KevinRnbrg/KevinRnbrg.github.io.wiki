@@ -5,7 +5,7 @@
 * Restarting the game will give the alien a random speed from 5-20 movement speed.
 * Win and loss count in the top left corner. Winning a game and restarting adds 1 point to wins and losing adds a point to losing.
 * Winning now makes the "You win" text green.
-* "You win" and "You lose" texts centered to be in the middle.
+* "You win" and "You lose" and "Draw" texts centered to be in the middle of the play area.
 * Added game title text and aligned the info text on the right side.
 
 # Bug fixes
