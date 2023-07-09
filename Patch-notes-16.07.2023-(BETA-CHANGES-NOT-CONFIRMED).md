@@ -7,6 +7,7 @@
 * Spaceship death and alien death now make sounds.
 * Spaceship shoot and alien shoot now make sounds.
 * Game, text and menu placement is now in a row.
+* Having 10 or more points speeds the spaceship bullet up by 5.
 * Added a menu to the left of the game. 'START GAME' will now be the default to starting the game, 'PAUSE GAME' will put the game in a paused state.
 
 # Bug fixes
