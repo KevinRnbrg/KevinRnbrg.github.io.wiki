@@ -2,8 +2,7 @@
 
 # New features / QOL
 * New sprites for green alien, spaceship bullet and green alien bullet.
-* Win/loss replaced with a point system.
-> Killing the alien now grants 1 point and losing subtracts 1 point. Can't go below 0.
+* Win/loss replaced with a point system. Killing the alien now grants 1 point and losing subtracts 1 point. Can't go below 0.
 * Spaceship sprite redesigned to look better with a dark background.
 * Spaceship death and alien death now make sounds.
 * Spaceship shoot and alien shoot now make sounds.
