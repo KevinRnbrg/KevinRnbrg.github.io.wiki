@@ -10,6 +10,7 @@
 * Game, text and menu placement is now in a row.
 * Having 10 or more points speeds the spaceship bullet up by 5.
 * Added credits text to refers to authors.
+* Changed default font of the website.
 
 # Bug fixes
 *  Win/loss record no longer changes colors upon winning or losing.
