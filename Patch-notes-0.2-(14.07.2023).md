@@ -1,4 +1,4 @@
-"Changes are not confirmed but in the testing."
+"This patch will be released sooner than usual because I am unable to upload the patch on Sunday the 16th. As such I will upload the patch the day that I can which is Friday the 14th. This patch brings better visual, sounds and a reworked points system with small changes listed below."
 
 # New features / QOL
 * New sprites for green alien, spaceship bullet and green alien bullet.
