@@ -5,6 +5,7 @@
 * Instead of the alien having a random speed every game the alien now speeds up the more points you get.
 * Pausing the game will now display "Paused" on screen.
 * The alien will now randomly choose to go either left or right at the start of a round instead of only going right.
+* Points text color changed to cyan to make it stand out more.
 
 # Bug fixes
 * Trying to collide with the enemy bullet after the enemy died no longer gives the "Draw" message. (The enemy bullet went invisible and stopped.)
