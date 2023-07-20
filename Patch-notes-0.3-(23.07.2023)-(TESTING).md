@@ -9,7 +9,10 @@
 * Points text color changed to cyan to make it stand out more.
 * Default game text colors are now cyan. Made win and lose text more vibrant to match with the default color.
 * Added a box to contain end-of-game texts.
+* Menu buttons are now accessible under the game window.
+* Added a link to the updates page as a banner to the right of the game.
 
 # Bug fixes
 * Trying to collide with the enemy bullet after the enemy died no longer gives the "Draw" message. (The enemy bullet went invisible and stopped.)
 * "You win", "You lose", "Draw" and "Press R to restart" texts are now center aligned.
+* Game now aligned in the center of the page.
