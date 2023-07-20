@@ -7,6 +7,8 @@
 * Pausing the game will now display "Paused" on screen.
 * The alien will now randomly choose to go either left or right at the start of a round instead of only going right.
 * Points text color changed to cyan to make it stand out more.
+* Default game text colors are now cyan. Made win and lose text more vibrant to match with the default color.
+* Added a box to contain end-of-game texts.
 
 # Bug fixes
 * Trying to collide with the enemy bullet after the enemy died no longer gives the "Draw" message. (The enemy bullet went invisible and stopped.)
