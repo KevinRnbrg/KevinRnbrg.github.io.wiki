@@ -1,4 +1,4 @@
-"Changes in testing"
+"A lot of visual enchantments and a rework on how the game works. Gameplay is now slower at first and faster as the game goes on."
 
 # Changes
 * Code made more compact and scalable for future changes.
