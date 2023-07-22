@@ -11,6 +11,7 @@
 * Added a box to contain end-of-game texts.
 * Menu buttons are now accessible under the game window.
 * Added a link to the updates page as a banner to the right of the game.
+* Added alien speed text to top left corner.
 
 # Bug fixes
 * Trying to collide with the enemy bullet after the enemy died no longer gives the "Draw" message. (The enemy bullet went invisible and stopped.)
