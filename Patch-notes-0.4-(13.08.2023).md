@@ -1,4 +1,4 @@
-"Changes in testing"
+"Small changes to the game and visual of the website. Development for the game has mostly ended and updates will be released less frequently."
 
 # Changes
 
